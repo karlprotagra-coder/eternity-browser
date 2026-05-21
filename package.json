@@ -1,0 +1,17 @@
+{
+  "name": "eternity-search",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "axios": "^1.16.0",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "flexsearch": "^0.8.212",
+    "fs": "^0.0.1-security",
+    "puppeteer": "^24.43.1"
+  }
+}

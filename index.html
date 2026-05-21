@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Eternity Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PROGRESS BAR -->
+<div id="progressBar"></div>
+
+<!-- LOADING -->
+<div id="loadingStatus"></div>
+
+<!-- TABS -->
+<div id="tabsBar">
+    <div id="tabs"></div>
+    <button id="newTab" onclick="newTab()">+</button>
+</div>
+
+<!-- TOOLBAR -->
+<div id="toolbar">
+    <button onclick="goBack()">◀</button>
+    <button onclick="goForward()">▶</button>
+    <button onclick="reloadPage()">⟳</button>
+
+    <input id="urlBar" placeholder="Search or type a URL">
+    <button onclick="goToUrl()">Go</button>
+</div>
+
+<!-- SEARCH AREA -->
+<div id="searchArea">
+    <div class="logo">Eternity</div>
+
+    <div class="search-box">
+        <input id="searchInput" placeholder="Search anything...">
+        <button onclick="search()">Search</button>
+    </div>
+</div>
+
+<!-- AI BOX -->
+<div id="aiBox"></div>
+
+<!-- RESULTS -->
+<div id="results"></div>
+
+<!-- BROWSER VIEW -->
+<iframe id="frame" sandbox="allow-forms allow-scripts allow-same-origin"></iframe>
+
+<script src="script.js"></script>
+</body>
+</html>

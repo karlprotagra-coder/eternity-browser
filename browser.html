@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eternity Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR (optional tabs UI if you use it here) -->
+<div id="tabsBar">
+    <div id="tabs"></div>
+    <button id="newTab">+</button>
+</div>
+
+<!-- SEARCH AREA -->
+<div id="searchArea">
+    <h1 class="logo">Eternity</h1>
+
+    <div class="search-box">
+        <input id="search" placeholder="Search anything...">
+        <button onclick="search()">Search</button>
+    </div>
+</div>
+
+<!-- AI + RESULTS -->
+<div id="aiBox"></div>
+<div id="results"></div>
+
+<!-- 🌐 THIS IS THE ACTUAL BROWSER SCREEN -->
+<iframe id="frame"></iframe>
+
+<script src="script.js"></script>
+
+</body>
+</html>
